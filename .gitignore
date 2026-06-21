@@ -1,0 +1,38 @@
+# Compiled class files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven or Gradle Build directories
+target/
+build/
+bin/
+
+# Eclipse/STS metadata (if applicable)
+.settings/
+.classpath
+.project
+.factorypath
+
+# VS Code specific files
+.vscode/
+*.code-workspace
+.history/
+
+# Operating System generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -- DATA FILES --
+# We explicitly ignore IDE or temporary log files, 
+# but your source .txt and .csv files will remain tracked.
+*.log
+*.tmp
+*.swp
